@@ -37,6 +37,22 @@ Repositorio con ejercicios de programación en Java realizados durante el ciclo 
 *   **Conceptos:** Bucle `for`, operador módulo (`%`), acumuladores.
 *   **Descripción:** Programa que recorre los números del 10 al 60, suma los pares y multiplica los impares.
 
+### 8. Bingo
+*   **Conceptos:** Arrays, matrices, números aleatorios, lógica de juego.
+*   **Descripción:** Simulación completa de un cartón de bingo con generación de números, tachado y comprobación de Bingo.
+
+### 9. Ejercicio5 (Alfil)
+*   **Conceptos:** Matrices, bucles `while`, gestión de límites, movimiento diagonal.
+*   **Descripción:** Dada una posición en un tablero de ajedrez, calcula todas las casillas a las que puede moverse un alfil.
+
+### 10. Almacén de Cajas
+*   **Conceptos:** Arrays, lógica de negocio, búsqueda de espacio, equilibrio de carga.
+*   **Descripción:** Simula un almacén con 8 estanterías inteligentes que colocan cajas de peso variable siguiendo reglas de equilibrio.
+
+### 11. Buscaminas Simplificado
+*   **Conceptos:** Matrices bidimensionales, gestión de vecinos, límites del tablero.
+*   **Descripción:** Versión simplificada del Buscaminas con un tablero 8x8, minas aleatorias y cálculo de minas adyacentes.
+
 ## 🚀 Cómo ejecutar los ejercicios
 1. Clona el repositorio y abre los archivos en tu IDE de Java (NetBeans, IntelliJ o Eclipse).
 2. Ejecuta cada clase como una aplicación Java.
