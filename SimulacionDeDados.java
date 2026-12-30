@@ -7,7 +7,7 @@ import libtarea3.Dado;
  *
  * @author Ana Zafra Vallejo
  */
-public class Ejercicio02 {
+public class SimulacionDeDados {
 
     public static void main(String[] args) {
 
