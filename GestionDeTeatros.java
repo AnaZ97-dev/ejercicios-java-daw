@@ -9,7 +9,7 @@ import libtarea3.Teatro;
  *
  * @author Ana Zafra Vallejo
  */
-public class Ejercicio01 {
+public class GestionDeTeatros {
 
     /**
      * @param args the command line arguments
