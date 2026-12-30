@@ -1,5 +1,3 @@
-package tarea03;
-
 import libtarea3.Dado;
 
 /**
