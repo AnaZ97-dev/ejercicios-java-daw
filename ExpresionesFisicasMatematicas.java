@@ -7,7 +7,7 @@ import java.util.Scanner;
  * 
  * @author Zafra Vallejo, Ana.
  */
-public class Ejercicio1 {
+public class ExpresionesFisicasMatematicas {
     
     // Definicion del enum que contiene los nombres de las expresiones a calcular
     // Al no ser declarado como public, se considera package-private (solo accesible dentro del mismo paquete.).
