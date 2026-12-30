@@ -1,5 +1,3 @@
-package prt2_ana_zafra_vallejo;
-
 import java.util.Scanner;
 
 /**
