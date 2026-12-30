@@ -1,5 +1,3 @@
-package ex1y2_ana;
-
 import java.util.Scanner;
 
 /**
