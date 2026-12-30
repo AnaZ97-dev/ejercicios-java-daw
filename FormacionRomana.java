@@ -42,7 +42,7 @@ import java.util.Scanner;
  *
  * @author Zafra Vallejo, Ana.
  */
-public class Ejercicio3_FormacionRomana {
+public class FormacionRomana {
 
     /**
      * @param args the command line arguments
