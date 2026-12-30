@@ -1,5 +1,3 @@
-package tarea1;
-
 import java.util.Scanner;
 
 /**
