@@ -1,5 +1,3 @@
-package RelE_EjerciciosAvanzados_Ana_Zafra;
-
 import java.util.Scanner;
 
 /**
