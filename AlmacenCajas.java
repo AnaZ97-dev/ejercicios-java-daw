@@ -1,5 +1,3 @@
-package RepasoExamen;
-
 import java.util.Scanner;
 
 /**
