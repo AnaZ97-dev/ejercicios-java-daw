@@ -1,5 +1,3 @@
-package tarea03;
-
 import java.time.LocalDateTime;
 import java.time.format.DateTimeFormatter;
 import libtarea3.Teatro;
