@@ -27,7 +27,7 @@ import java.util.Scanner;
  *
  * @author Zafra Vallejo, Ana. 
  */
-public class Ejercicio2_MaquinaExpendedora {
+public class MaquinaExpendedora {
 
     /**
      * @param args the command line arguments
