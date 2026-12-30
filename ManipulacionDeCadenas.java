@@ -8,7 +8,7 @@ import java.util.Scanner;
  * @author Zafra Vallejo, Ana.
  */
 
-public class Ejercicio2 {
+public class ManipulacionDeCadenas {
 
     public static void main(String[] args) {
 
