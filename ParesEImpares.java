@@ -1,5 +1,3 @@
-package ex1y2_ana;
-
 /**
  * Recorra los números del 10 al 60 (ambos incluidos).
  *
