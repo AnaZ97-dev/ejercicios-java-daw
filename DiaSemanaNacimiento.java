@@ -12,7 +12,7 @@ import java.util.Scanner;
  *
  * @author Ana Zafra Vallejo
  */
-public class Ejercicio03 {
+public class DiaSemanaNacimiento {
 
     public static void main(String[] args) {
         //----------------------------------------------
