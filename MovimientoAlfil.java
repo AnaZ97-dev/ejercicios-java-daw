@@ -11,7 +11,7 @@ import java.util.Scanner;
  *
  * @author Zafra Vallejo, Ana.
  */
-public class Ejercicio5 {
+public class MovimientoAlfil {
 
     //PROCESO
     //Se carga el tablero unicamente con los espacios.
